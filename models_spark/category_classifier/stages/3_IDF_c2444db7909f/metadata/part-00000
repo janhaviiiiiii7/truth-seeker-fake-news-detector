@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.IDFModel","timestamp":1765031175635,"sparkVersion":"3.5.1","uid":"IDF_c2444db7909f","paramMap":{"inputCol":"raw","outputCol":"tfidf_cat"},"defaultParamMap":{"minDocFreq":0,"outputCol":"IDF_c2444db7909f__output"}}

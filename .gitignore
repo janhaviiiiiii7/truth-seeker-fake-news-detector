@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Spark
+metastore_db/
+spark-warehouse/
+derby.log
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Data (uncomment if CSV files are too large for GitHub)
+# data/*.csv
+
+# Models (uncomment if too large, provide download link instead)
+# models_spark/
+
+# Temporary files
+tmp/
+temp/
+desktop.ini
+
+# Large data files - download separately
+data/*.csv
+
+# Large data files - download from Google Drive
+data/*.csv
