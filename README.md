@@ -7,9 +7,6 @@ A real-time fake news detection system powered by Apache Spark MLlib ensemble mo
 **Institution:** University at Buffalo
 **Professor:** Justin Del Vecchio
 
-![Truth Seeker Web Interface](pictures/picture1.png)
-![Truth Seeker Web Interface](pictures/picture2.png)
-
 ## 📋 Table of Contents
 
 - [Overview](#overview)
@@ -455,6 +452,7 @@ python mcp_server.py --http
 # Visit
 # http://localhost:8000
 ```
+
 
 ## 📦 Dataset
 
